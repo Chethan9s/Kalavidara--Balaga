@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.kalavidara.balaga.app-mergeDebugResources-30:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\asusr\\.gradle\\caches\\9.2.1\\transforms\\1c2b583aa10636415d7ba713bc2e6375\\workspace\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

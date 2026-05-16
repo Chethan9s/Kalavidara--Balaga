@@ -1,0 +1,23 @@
+{
+  "project_info": {
+    "project_number": "123456789",
+    "project_id": "kalavidara-balaga",
+    "storage_bucket": "kalavidara-balaga.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789:android:abcdef",
+        "android_client_info": {
+          "package_name": "com.kalavidara.balaga"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "YOUR_API_KEY_HERE"
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}
